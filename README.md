@@ -112,6 +112,9 @@
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/Dawn-Brilliance"><img src="https://avatars.githubusercontent.com/u/186166693?v=4?s=100" width="100px;" alt="Dawn-Brilliance"/><br /><sub><b>Dawn-Brilliance</b></sub></a><br /><a href="#content-Dawn-Brilliance" title="Content">🖋</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/CSmedicos"><img src="https://avatars.githubusercontent.com/u/147293017?v=4?s=100" width="100px;" alt="CSmedicos"/><br /><sub><b>CSmedicos</b></sub></a><br /><a href="#content-CSmedicos" title="Content">🖋</a></td>
     </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/ThreadDesolated"><img src="https://avatars.githubusercontent.com/u/316045993?v=4?s=100" width="100px;" alt="ThreadDesolated"/><br /><sub><b>ThreadDesolated</b></sub></a><br /><a href="#content-ThreadDesolated" title="Content">🖋</a></td>
+    </tr>
   </tbody>
   <tfoot>
     <tr>
